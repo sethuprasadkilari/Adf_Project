@@ -1,0 +1,15 @@
+{
+	"name": "Optmsadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "52487c17-04d2-4b1d-87b4-46fb2a9e6200",
+		"tenantId": "96d833f9-9961-48bb-b982-baa5c67db223"
+	}
+}

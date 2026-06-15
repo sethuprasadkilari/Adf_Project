@@ -1,0 +1,6 @@
+{
+	"name": "OptumSHIR",
+	"properties": {
+		"type": "SelfHosted"
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"name": "adls2adf_ls",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://optmadlsstg.dfs.core.windows.net",
+			"accountKey": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "akv2adf_ls",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "optumadlskey"
+			}
+		}
+	}
+}

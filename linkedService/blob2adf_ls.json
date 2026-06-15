@@ -1,0 +1,19 @@
+{
+	"name": "blob2adf_ls",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobStorage",
+		"typeProperties": {
+			"connectionString": {
+				"type": "AzureKeyVaultSecret",
+				"store": {
+					"referenceName": "akv2adf_ls",
+					"type": "LinkedServiceReference"
+				},
+				"secretName": "optumblobacceskey",
+				"secretVersion": "52ddcb1db75042a28cefb8bf0b7e0580"
+			}
+		}
+	}
+}
